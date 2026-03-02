@@ -1,0 +1,38 @@
+html {
+  background-color: red;
+  height: 100%;
+}
+
+body {
+  background-color: lightblue;
+  height: 100%;
+}
+
+h1 {
+  text-align: center;
+}
+
+img {
+  display: block;
+  margin: auto;
+}
+
+#wrapper {
+  background-color: lightgreen;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+header {
+  background-color: orange;
+  padding: 1rem;
+}
+main {
+  background-color: limegreen;
+  padding: 1rem;
+  flex: 1;
+}
+footer {
+  background-color: steelblue;
+  padding: 1rem;
+}
